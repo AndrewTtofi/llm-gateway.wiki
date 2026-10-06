@@ -22,6 +22,7 @@
 - [API](API-Reference)
 - [Operations and deployment](Operations-and-Deployment)
 - [Production deployment](Production-Deployment)
+- [Runbooks](Runbooks)
 - [Testing and benchmarks](Testing-and-Benchmarks)
 - [Security](Security)
 
