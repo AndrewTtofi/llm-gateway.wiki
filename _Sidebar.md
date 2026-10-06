@@ -27,5 +27,6 @@
 
 **More**
 - [Subscriptions and terms](Subscriptions-and-Terms)
+- [Roadmap](Roadmap)
 - [FAQ](FAQ)
 - [Glossary](Glossary)
